@@ -1,0 +1,36 @@
+
+.parent {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 700px;
+    border: 1px solid black;
+}
+
+
+
+.child {
+    min-width: 200px;
+    height: 200px;
+    border: 1px solid green;
+    border-radius: 20px;
+    /* margin-right: 20px; */
+}
+
+.brand {
+    width: 200px;
+    height: 200px;
+}
+
+.brand img {
+    width: 100%;
+}
+ .brand h5 {
+    font-size: 20px;
+    text-align: center;
+ }
+
+ .brands {
+    display: flex;
+    gap: 20px; 
+ }
